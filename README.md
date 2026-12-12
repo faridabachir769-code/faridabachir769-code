@@ -77,14 +77,6 @@
   <img src="https://streak-stats.demolab.com?user=faridabachir769-code&background=FADADD&hide_border=true&ring=C2185B&fire=C2185B&currStreakNum=C2185B&currStreakLabel=C2185B&sideNums=C2185B&sideLabels=C2185B&dates=C2185B&stroke=F4A9C0" alt="GitHub streak" />
 </div>
 
-<br>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=faridabachir769-code&bg_color=FADADD&color=C2185B&line=C2185B&point=C2185B&area=true&area_color=F4A9C0&title_color=C2185B&hide_border=true" alt="Contribution activity graph" width="100%" />
-</div>
-
-<br>
-
 <!-- CONTRIBUTION SNAKE -->
 <h2 align="center">Contribution Snake</h2>
 
