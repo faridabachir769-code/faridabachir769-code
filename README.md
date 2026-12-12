@@ -1,27 +1,20 @@
 <!-- ===================================================================
   GitHub Profile README
   Le dépôt doit s'appeler exactement : faridabachir769-code/faridabachir769-code
-  Seule chose à remplacer : [NOM_DE_TON_REPO] dans le badge Stars
+  A remplacer plus tard : [NOM_DE_TON_REPO] dans le badge Stars (2 endroits)
 ==================================================================== -->
 
-<!-- BANNER -->
+<!-- BANNER + TITLE -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:FF69B4,100:EF93C4&height=180&section=header">
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:FF69B4,100:F8BBD0&height=180&section=header">
-    <img alt="Farida Bachir banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:FF69B4,100:F8BBD0&height=180&section=header" width="100%">
-  </picture>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FADADD,100:F4A9C0&height=200&section=header&text=Hey+there,+I%27m+Farida&fontColor=C2185B&fontSize=48&fontAlignY=40" width="100%" alt="Hey there, I'm Farida" />
 </div>
 
 <br>
 
-<!-- TITLE -->
-<h1 align="center">Hey there, I'm Farida</h1>
-
 <!-- TYPING ANIMATION -->
 <div align="center">
   <a href="https://github.com/faridabachir769-code">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=650&height=45&lines=Computer+Science+Student;AI+and+Ethical+Hacking+Enthusiast;Full-Stack+Developer;Building+AI+Robotics+for+Dermatology" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=C2185B&background=FADADD&center=true&vCenter=true&width=650&height=45&lines=Computer+Science+Student;AI+and+Ethical+Hacking+Enthusiast;Full-Stack+Developer;Building+AI+Robotics+for+Dermatology" alt="Typing animation" />
   </a>
 </div>
 
@@ -30,12 +23,12 @@
 <!-- BADGES -->
 <div align="center">
   <a href="https://github.com/faridabachir769-code?tab=followers">
-    <img src="https://img.shields.io/github/followers/faridabachir769-code?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=1a1a1a&color=FF69B4" alt="GitHub followers" />
+    <img src="https://img.shields.io/github/followers/faridabachir769-code?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=C2185B&color=D6447F" alt="GitHub followers" />
   </a>
  <!-- <a href="https://github.com/faridabachir769-code/[NOM_DE_TON_REPO]/stargazers">
-    <img src="https://img.shields.io/github/stars/faridabachir769-code/[NOM_DE_TON_REPO]?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=1a1a1a&color=EF93C4" alt="GitHub stars" />
+    <img src="https://img.shields.io/github/stars/faridabachir769-code/[NOM_DE_TON_REPO]?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=C2185B&color=D6447F" alt="GitHub stars" />
   </a>-->
-  <img src="https://komarev.com/ghpvc/?username=faridabachir769-code&style=for-the-badge&label=Profile+Views&labelColor=1a1a1a&color=F8BBD0" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=faridabachir769-code&style=for-the-badge&label=Profile+Views&labelColor=C2185B&color=D6447F" alt="Profile views" />
 </div>
 
 <br>
@@ -60,7 +53,7 @@
         </ul>
       </td>
       <td width="35%" align="center" valign="middle">
-        <img src="https://github.com/faridabachir769-code.png" alt="Farida Bachir" width="100%" />
+        <img src="https://github.com/faridabachir769-code.png?v=2" alt="Farida Bachir" width="100%" />
       </td>
     </tr>
   </table>
@@ -81,17 +74,13 @@
 <h2 align="center">GitHub Stats</h2>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=faridabachir769-code&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakNum=FF69B4&currStreakLabel=FF69B4&sideNums=EF93C4&sideLabels=F8BBD0&dates=F8BBD0&stroke=F8BBD0" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=faridabachir769-code&background=FADADD&hide_border=true&ring=C2185B&fire=C2185B&currStreakNum=C2185B&currStreakLabel=C2185B&sideNums=C2185B&sideLabels=C2185B&dates=C2185B&stroke=F4A9C0" alt="GitHub streak" />
 </div>
 
 <br>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=faridabachir769-code&bg_color=0d1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&area_color=EF93C4&title_color=FF69B4&hide_border=true">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=faridabachir769-code&bg_color=ffffff&color=FF69B4&line=FF69B4&point=EF93C4&area=true&area_color=F8BBD0&title_color=FF69B4&hide_border=true">
-    <img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=faridabachir769-code&bg_color=ffffff&color=FF69B4&line=FF69B4&point=EF93C4&area=true&area_color=F8BBD0&title_color=FF69B4&hide_border=true" width="100%">
-  </picture>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=faridabachir769-code&bg_color=FADADD&color=C2185B&line=C2185B&point=C2185B&area=true&area_color=F4A9C0&title_color=C2185B&hide_border=true" alt="Contribution activity graph" width="100%" />
 </div>
 
 <br>
@@ -154,13 +143,13 @@
 
 <div align="center">
   <a href="https://linkedin.com/in/farida-bachir-b88b46389">
-    <img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-C2185B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://discord.com/users/1457174958185910487">
     <img src="https://img.shields.io/badge/Discord-farvel__09419-D6447F?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
   <a href="mailto:fbachir323@gmail.com">
-    <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-C2185B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </div>
 
@@ -168,5 +157,5 @@
 
 <!-- FOOTER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:FF69B4,100:F8BBD0&height=140&section=footer" width="100%" alt="Footer wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F4A9C0,100:FADADD&height=140&section=footer" width="100%" alt="Footer wave" />
 </div>
