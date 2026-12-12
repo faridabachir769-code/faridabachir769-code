@@ -156,7 +156,7 @@
   <a href="https://linkedin.com/in/farida-bachir-b88b46389">
     <img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <img src="https://img.shields.io/badge/Discord-farvel__09419-EF93C4?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  <img src="https://img.shields.io/badge/1457174958185910487?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   <a href="mailto:fbachir323@gmail.com">
     <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
